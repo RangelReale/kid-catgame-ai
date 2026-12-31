@@ -182,6 +182,8 @@ For a new version of the game, also change `application/short_version`.
 export DEVELOPER_DIR=/Applications/Xcode.app/Contents/Developer
 rm -rf build/ios && mkdir -p build/ios
 godot --headless --path . --export-release "iOS" build/ios/catgame.xcodeproj
+/usr/libexec/PlistBuddy -c "Delete :ITSAppUsesNonExemptEncryption" \
+  build/ios/catgame/catgame-Info.plist
 xcodebuild -project build/ios/catgame.xcodeproj -scheme catgame \
   -configuration Release -destination 'generic/platform=iOS' \
   -archivePath build/ios/catgame.xcarchive -allowProvisioningUpdates \
@@ -193,8 +195,15 @@ xcodebuild -exportArchive -archivePath build/ios/catgame.xcarchive \
 
 `archive` signs for development, and `-exportArchive` signs again for the
 store and uploads. After about 15 minutes, the upload shows up in App Store
-Connect, in the version's "Build" section. Godot already declares in
-`Info.plist` that the game uses no encryption (`ITSAppUsesNonExemptEncryption`).
+Connect, in the version's "Build" section.
+
+Godot declares in `Info.plist` that the game needs no encryption documents
+(`ITSAppUsesNonExemptEncryption`). But the game contains Mbed TLS, an
+encryption library that comes with Godot. That is why the `PlistBuddy`
+command deletes this declaration, and App Store Connect asks the question for
+each build. The answer is: the game contains standard encryption algorithms
+that are not those of Apple's system, and it is not offered in France. With
+France in the list of countries, Apple asks for a French declaration.
 
 ## Common to both systems
 
