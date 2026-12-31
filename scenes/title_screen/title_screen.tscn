@@ -1,9 +1,11 @@
-[gd_scene load_steps=6 format=3]
+[gd_scene load_steps=8 format=3]
 
 [ext_resource type="Script" path="res://scenes/title_screen/title_screen.gd" id="1_title"]
 [ext_resource type="Shader" path="res://scenes/sepia/sepia.gdshader" id="2_sepia"]
 [ext_resource type="AudioStream" path="res://assets/music/title.wav" id="3_music"]
 [ext_resource type="PackedScene" path="res://scenes/language_flag/language_flag.tscn" id="4_flag"]
+[ext_resource type="PackedScene" path="res://scenes/info_button/info_button.tscn" id="5_info"]
+[ext_resource type="PackedScene" path="res://scenes/info_panel/info_panel.tscn" id="6_panel"]
 
 [sub_resource type="ShaderMaterial" id="ShaderMaterial_sepia"]
 shader = ExtResource("2_sepia")
@@ -68,9 +70,9 @@ layout_mode = 1
 anchors_preset = 1
 anchor_left = 1.0
 anchor_right = 1.0
-offset_left = -78.0
+offset_left = -86.0
 offset_top = 8.0
-offset_right = -8.0
+offset_right = -16.0
 offset_bottom = 28.0
 grow_horizontal = 0
 mouse_filter = 2
@@ -84,6 +86,15 @@ locale = "pt_BR"
 [node name="English" parent="Visual/Languages" instance=ExtResource("4_flag")]
 layout_mode = 2
 locale = "en"
+
+[node name="Info" parent="Visual" instance=ExtResource("5_info")]
+layout_mode = 1
+offset_left = 16.0
+offset_top = 8.0
+offset_right = 36.0
+offset_bottom = 28.0
+
+[node name="InfoPanel" parent="." instance=ExtResource("6_panel")]
 
 [node name="Music" type="AudioStreamPlayer" parent="."]
 stream = ExtResource("3_music")

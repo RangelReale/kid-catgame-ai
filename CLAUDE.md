@@ -52,7 +52,8 @@ para voltar", e um botão volta à tela de início. Do marco 4, falta o peixe pa
 controle, quatro botões redondos nos cantos de baixo fazem o gato andar e
 pular (início do marco 6). O jogo também roda no iPad. O jogo fala português e
 inglês: abre no idioma do aparelho, e duas bandeiras na tela de início (ou a
-tecla L) trocam o idioma. A filha pediu 20 fases. Atualize esta seção a cada marco.
+tecla L) trocam o idioma. Em inglês, o jogo se chama "Rainbow Cat Adventure".
+Um botão "i" na tela de início mostra a política de privacidade. A filha pediu 20 fases. Atualize esta seção a cada marco.
 
 ## Quem pede as mudanças
 

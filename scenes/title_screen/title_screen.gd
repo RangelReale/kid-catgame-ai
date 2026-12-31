@@ -6,11 +6,19 @@ signal start_requested
 
 ## Seconds the "press a button" words take to fade out and back in.
 @export var blink_duration: float = 1.2
+## The biggest size of the letters of the game's name. A long name gets
+## smaller letters, to fit the screen.
+@export var title_font_size: int = 56
+## Space left free on each side of the game's name.
+@export var title_margin: float = 24.0
 
 ## On the web, the browser mutes all sound until the first key or click.
 static var _audio_unlocked: bool = not OS.has_feature("web")
 
+@onready var _title: Label = $Visual/Title
 @onready var _press_label: Label = $Visual/Press
+@onready var _info: InfoButton = $Visual/Info
+@onready var _info_panel: InfoPanel = $InfoPanel
 @onready var _music: AudioStreamPlayer = $Music
 @onready var _flags: Array[Node] = $Visual/Languages.get_children()
 
@@ -27,6 +35,22 @@ func _ready() -> void:
 		flag.pressed.connect(_on_flag_pressed.bind(flag.locale))
 	Language.changed.connect(_update_flags)
 	_update_flags()
+	_info.pressed.connect(_info_panel.open)
+	Language.changed.connect(_fit_title)
+	_title.resized.connect(_fit_title)
+	_fit_title()
+
+
+## Picks the biggest letters that show the whole name in one line.
+func _fit_title() -> void:
+	var font := _title.get_theme_font("font")
+	var width := font.get_string_size(tr(_title.text), HORIZONTAL_ALIGNMENT_LEFT, -1,
+			title_font_size).x
+	var room := _title.size.x - 2.0 * title_margin
+	var size := title_font_size
+	if width > room and room > 0.0:
+		size = floori(title_font_size * room / width)
+	_title.add_theme_font_size_override("font_size", size)
 
 
 func _update_flags() -> void:
@@ -59,12 +83,19 @@ func _update_music() -> void:
 func _unhandled_input(event: InputEvent) -> void:
 	if not visible:
 		return
+	if _info_panel.visible:
+		# A key or a controller button closes the panel. Fingers and the mouse
+		# scroll its text and use its button.
+		if (event is InputEventKey or event is InputEventJoypadButton) and is_start_event(event):
+			get_viewport().set_input_as_handled()
+			_info_panel.hide()
+		return
 	if event.is_action_pressed("change_language"):
 		get_viewport().set_input_as_handled()
 		_unlock_audio()
 		Language.choose_next()
 		return
-	if is_start_event(event) and not _is_on_flag(event):
+	if is_start_event(event) and not _is_on_button(event):
 		get_viewport().set_input_as_handled()
 		# On the web, the first press only turns the sound on; the next one
 		# starts the game.
@@ -72,14 +103,14 @@ func _unhandled_input(event: InputEvent) -> void:
 			start_requested.emit()
 
 
-## True when a finger touches a language flag. The flag itself takes care of
-## it, so the game does not start.
-func _is_on_flag(event: InputEvent) -> bool:
+## True when a finger touches a language flag or the information button. The
+## button itself takes care of it, so the game does not start.
+func _is_on_button(event: InputEvent) -> bool:
 	if not event is InputEventScreenTouch:
 		return false
 	var position := (event as InputEventScreenTouch).position
-	return _flags.any(func(flag: Node) -> bool:
-			return (flag as Control).get_global_rect().has_point(position))
+	return (_flags + [_info]).any(func(button: Node) -> bool:
+			return (button as Control).get_global_rect().has_point(position))
 
 
 ## Actions whose keys count as a start, besides the keys that type something.

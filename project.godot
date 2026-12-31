@@ -11,13 +11,14 @@ config_version=5
 [application]
 
 config/name="Jogo do gato"
+config/name.ios="Rainbow Cat Adventure"
 run/main_scene="res://scenes/main.tscn"
 config/features=PackedStringArray("4.7", "GL Compatibility")
 boot_splash/bg_color=Color(0.53, 0.81, 0.92, 1)
 boot_splash/image="res://assets/icons/splash.png"
 config/icon="res://assets/icons/icon.png"
 config/name_localized={
-"en": "Cat Game",
+"en": "Rainbow Cat Adventure",
 "pt_BR": "Jogo do gato"
 }
 

@@ -121,6 +121,15 @@ Unidos) mostram o idioma em uso. Tocar ou clicar numa bandeira troca o
 idioma, e a ação `change_language` passa para o próximo. Nenhuma das duas
 começa o jogo.
 
+No outro canto, o botão "i" (`scenes/info_button/`) abre um painel
+(`scenes/info_panel/`) com a política de privacidade e a licença do Godot. A
+App Store exige a política dentro do jogo. O painel não tem links, para a
+criança não sair do jogo.
+
+O nome do jogo no iPhone e no iPad vem de `config/name.ios`, no
+`project.godot`. O Godot usa esse nome como o nome em inglês e ignora o `en` de
+`config/name_localized`.
+
 ## Tela
 
 O jogo tem uma resolução base fixa de 480x270 pontos, na proporção 16:9. O

@@ -1,8 +1,13 @@
 keys,pt_BR,en
-TITLE,Jogo do gato,Cat Game
+TITLE,Jogo do gato,Rainbow Cat Adventure
 PRESS_TO_START,Aperte um botão para começar,Press a button to start
 YOU_WON,Você venceu!,You won!
 MADE_BY,Feito por,Made by
 DAUGHTER,Filha,Daughter
 FATHER,Pai,Dad
 PRESS_TO_GO_BACK,Aperte um botão para voltar,Press a button to go back
+PRIVACY_TITLE,Política de privacidade,Privacy policy
+PRIVACY_TEXT,"O jogo não coleta dados pessoais.\nO jogo não envia nada pela internet.\nO jogo não tem anúncios, contas nem compras.\nO jogo não usa ferramentas de análise nem de rastreamento.\nO jogo guarda só o idioma escolhido, neste aparelho. Esse dado some quando o jogo é apagado.\n\nA política completa e o contato ficam em github.com/RangelReale/kid-catgame-ai","The game does not collect personal data.\nThe game does not send anything over the internet.\nThe game has no ads, no accounts and no purchases.\nThe game uses no analytics or tracking tools.\nThe game stores only the chosen language, on this device. This data is removed when the game is deleted.\n\nThe full policy and the contact are at github.com/RangelReale/kid-catgame-ai"
+PRIVACY_WEB,"A página do jogo na internet conta as visitas com o Cloudflare Web Analytics, sem cookies.","The game's web page counts visits with Cloudflare Web Analytics, without cookies."
+LICENSE_TITLE,Feito com o Godot Engine,Made with Godot Engine
+CLOSE,Fechar,Close

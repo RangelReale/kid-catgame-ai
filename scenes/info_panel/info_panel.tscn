@@ -1,0 +1,89 @@
+[gd_scene load_steps=2 format=3]
+
+[ext_resource type="Script" path="res://scenes/info_panel/info_panel.gd" id="1_panel"]
+
+[node name="InfoPanel" type="Control"]
+layout_mode = 3
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+script = ExtResource("1_panel")
+
+[node name="Background" type="ColorRect" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+color = Color(0.2, 0.12, 0.08, 0.96)
+
+[node name="Margin" type="MarginContainer" parent="."]
+layout_mode = 1
+anchors_preset = 15
+anchor_right = 1.0
+anchor_bottom = 1.0
+grow_horizontal = 2
+grow_vertical = 2
+mouse_filter = 2
+theme_override_constants/margin_left = 44
+theme_override_constants/margin_top = 14
+theme_override_constants/margin_right = 44
+theme_override_constants/margin_bottom = 18
+
+[node name="Rows" type="VBoxContainer" parent="Margin"]
+layout_mode = 2
+mouse_filter = 2
+theme_override_constants/separation = 8
+
+[node name="Scroll" type="ScrollContainer" parent="Margin/Rows"]
+layout_mode = 2
+size_flags_vertical = 3
+horizontal_scroll_mode = 0
+
+[node name="Texts" type="VBoxContainer" parent="Margin/Rows/Scroll"]
+layout_mode = 2
+size_flags_horizontal = 3
+mouse_filter = 2
+theme_override_constants/separation = 6
+
+[node name="PrivacyTitle" type="Label" parent="Margin/Rows/Scroll/Texts"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.95, 1)
+theme_override_font_sizes/font_size = 16
+text = "PRIVACY_TITLE"
+
+[node name="Privacy" type="Label" parent="Margin/Rows/Scroll/Texts"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "PRIVACY_TEXT"
+autowrap_mode = 3
+
+[node name="PrivacyWeb" type="Label" parent="Margin/Rows/Scroll/Texts"]
+layout_mode = 2
+theme_override_font_sizes/font_size = 11
+text = "PRIVACY_WEB"
+autowrap_mode = 3
+
+[node name="LicenseTitle" type="Label" parent="Margin/Rows/Scroll/Texts"]
+layout_mode = 2
+theme_override_colors/font_color = Color(1, 0.85, 0.95, 1)
+theme_override_font_sizes/font_size = 16
+text = "LICENSE_TITLE"
+
+[node name="License" type="Label" parent="Margin/Rows/Scroll/Texts"]
+auto_translate_mode = 2
+layout_mode = 2
+theme_override_font_sizes/font_size = 9
+autowrap_mode = 3
+
+[node name="Close" type="Button" parent="Margin/Rows"]
+custom_minimum_size = Vector2(120, 32)
+layout_mode = 2
+size_flags_horizontal = 4
+focus_mode = 0
+theme_override_font_sizes/font_size = 16
+text = "CLOSE"
