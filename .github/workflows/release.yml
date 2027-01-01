@@ -81,14 +81,14 @@ jobs:
           echo "$KEYSTORE_BASE64" | base64 -d > "$GODOT_ANDROID_KEYSTORE_RELEASE_PATH"
           mkdir -p build/android
           godot --headless --path . --export-release "Android" build/android/catgame.apk
-          cp build/android/catgame.apk "build/release/catgame-$VERSION.apk"
+          cp build/android/catgame.apk "build/release/rainbow-cat-adventure-$VERSION.apk"
 
       - name: Export Web
         run: |
           mkdir -p build/web
           godot --headless --path . --export-release "Web" build/web/index.html
           test -f build/web/index.html
-          (cd build/web && zip -qr "$GITHUB_WORKSPACE/build/release/catgame-$VERSION-web.zip" .)
+          (cd build/web && zip -qr "$GITHUB_WORKSPACE/build/release/rainbow-cat-adventure-$VERSION-web.zip" .)
 
       - name: Create release
         env:

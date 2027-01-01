@@ -240,8 +240,8 @@ runs by hand:
 1. On GitHub, open **Actions > Release > Run workflow**.
 2. Type the version without the `v`, for example `0.3`.
 3. The workflow creates the tag `v0.3` on the `master` commit and attaches
-   the files `rainbow-cat-adventure-0.3-setup.exe`, `catgame-0.3.apk` and
-   `catgame-0.3-web.zip` to the release.
+   the files `rainbow-cat-adventure-0.3-setup.exe`, `rainbow-cat-adventure-0.3.apk` and
+   `rainbow-cat-adventure-0.3-web.zip` to the release.
 
 From the terminal: `gh workflow run release.yml -f version=0.3`.
 
