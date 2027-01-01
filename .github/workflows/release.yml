@@ -68,7 +68,7 @@ jobs:
         run: |
           mkdir -p build/release
           makensis -DVERSION="$VERSION" -DSOURCE_DIR="$PWD/build/windows" \
-            -DOUTFILE="$PWD/build/release/catgame-$VERSION-setup.exe" tools/installer/catgame.nsi
+            -DOUTFILE="$PWD/build/release/rainbow-cat-adventure-$VERSION-setup.exe" tools/installer/catgame.nsi
 
       - name: Export Android
         env:

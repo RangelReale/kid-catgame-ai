@@ -239,7 +239,7 @@ web. Ele só roda à mão:
 1. No GitHub, abra **Actions > Release > Run workflow**.
 2. Escreva a versão sem o `v`, por exemplo `0.3`.
 3. O workflow cria a tag `v0.3` no commit de `master` e anexa à versão os
-   arquivos `catgame-0.3-setup.exe`, `catgame-0.3.apk` e
+   arquivos `rainbow-cat-adventure-0.3-setup.exe`, `catgame-0.3.apk` e
    `catgame-0.3-web.zip`.
 
 Pelo terminal: `gh workflow run release.yml -f version=0.3`.
