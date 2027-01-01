@@ -126,9 +126,11 @@ No outro canto, o botão "i" (`scenes/info_button/`) abre um painel
 App Store exige a política dentro do jogo. O painel não tem links, para a
 criança não sair do jogo.
 
-O nome do jogo no iPhone e no iPad vem de `config/name.ios`, no
-`project.godot`. O Godot usa esse nome como o nome em inglês e ignora o `en` de
-`config/name_localized`.
+O título oficial do jogo é "Rainbow Cat Adventure", em `config/name`, no
+`project.godot`. Em português, ele se chama "Aventura do Gato Arco-Íris", em
+`config/name_localized`. A linha `TITLE` do `strings.csv` tem os dois nomes. As
+predefinições do Android e do Windows e o instalador do Windows repetem o título
+oficial.
 
 ## Tela
 

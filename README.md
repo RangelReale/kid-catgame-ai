@@ -1,4 +1,4 @@
-# kid-catgame-ai
+# Rainbow Cat Adventure
 
 🇧🇷 [Leia em português](README.pt-br.md)
 

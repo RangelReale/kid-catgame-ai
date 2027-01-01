@@ -1,4 +1,4 @@
-# kid-catgame-ai
+# Aventura do Gato Arco-Íris
 
 🇺🇸 [Read in English](README.md)
 

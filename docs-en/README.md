@@ -1,4 +1,4 @@
-# Cat game documentation
+# Rainbow Cat Adventure documentation
 
 [Português](../docs-pt-br/README.md)
 

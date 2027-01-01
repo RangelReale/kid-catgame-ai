@@ -2,8 +2,8 @@
 
 [English](../docs-en/08-privacy.md)
 
-Esta política vale para o Jogo do gato ("Rainbow Cat Adventure" em inglês) em
-todas as plataformas. O jogo também mostra a política: toque no botão "i" da
+Esta política vale para o jogo Aventura do Gato Arco-Íris ("Rainbow Cat Adventure" em
+inglês) em todas as plataformas. O jogo também mostra a política: toque no botão "i" da
 tela de início.
 
 - O jogo não coleta dados pessoais.

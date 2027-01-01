@@ -3,7 +3,9 @@
 
 Unicode true
 
-!define APP_NAME "Jogo do gato"
+!define APP_NAME "Rainbow Cat Adventure"
+; The game's name in older versions. Their shortcuts are replaced.
+!define OLD_APP_NAME "Jogo do gato"
 !define APP_EXE "catgame.exe"
 !define UNINSTALL_KEY "Software\Microsoft\Windows\CurrentVersion\Uninstall\catgame"
 
@@ -26,6 +28,8 @@ Section
   SetOutPath "$INSTDIR"
   File /r "${SOURCE_DIR}/*.*"
   WriteUninstaller "$INSTDIR\uninstall.exe"
+  Delete "$SMPROGRAMS\${OLD_APP_NAME}.lnk"
+  Delete "$DESKTOP\${OLD_APP_NAME}.lnk"
   CreateShortcut "$SMPROGRAMS\${APP_NAME}.lnk" "$INSTDIR\${APP_EXE}"
   CreateShortcut "$DESKTOP\${APP_NAME}.lnk" "$INSTDIR\${APP_EXE}"
   WriteRegStr HKCU "${UNINSTALL_KEY}" "DisplayName" "${APP_NAME}"

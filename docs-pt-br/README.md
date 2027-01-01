@@ -1,4 +1,4 @@
-# Documentos do jogo do gato
+# Documentos do jogo Aventura do Gato Arco-Íris
 
 [English](../docs-en/README.md)
 

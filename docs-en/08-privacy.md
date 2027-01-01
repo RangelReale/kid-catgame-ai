@@ -2,8 +2,8 @@
 
 [Português](../docs-pt-br/08-privacidade.md)
 
-This policy covers Rainbow Cat Adventure ("Jogo do gato" in Portuguese) on every
-platform. The game also shows it: touch the "i" button on the title screen.
+This policy covers Rainbow Cat Adventure ("Aventura do Gato Arco-Íris" in Portuguese) on
+every platform. The game also shows it: touch the "i" button on the title screen.
 
 - The game does not collect personal data.
 - The game does not send anything over the internet.

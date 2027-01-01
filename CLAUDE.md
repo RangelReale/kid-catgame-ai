@@ -1,4 +1,4 @@
-# Jogo do gato
+# Rainbow Cat Adventure
 
 Um jogo 2D de plataforma lateral com um gato, feito por um pai e sua filha de
 6 anos. Os detalhes estão em [docs-pt-br/](docs-pt-br/README.md) (em inglês, em [docs-en/](docs-en/README.md)).
@@ -39,7 +39,7 @@ vão para a próxima fase e para a anterior. Uma bandeira no fim de
 cada uma leva à próxima (marco 8 pronto). Enquanto carrega, o jogo mostra o
 gato sobre o céu (`assets/icons/splash.png`, gerada por
 `tools/splash/make_splash.gd`), no lugar do logo do Godot. O jogo abre numa tela de início
-com "Jogo do gato" em letras grandes e algumas fases rodando sozinhas no
+com "Aventura do Gato Arco-Íris" em letras grandes e algumas fases rodando sozinhas no
 fundo, em tom sépia. Toca uma musiquinha de bipes, como nos PCs antigos
 (`assets/music/title.wav`, gerada por `tools/music/make_title_music.py`), e
 os sons das fases ficam mudos no canal `Sounds`. Qualquer botão começa a
@@ -52,7 +52,7 @@ para voltar", e um botão volta à tela de início. Do marco 4, falta o peixe pa
 controle, quatro botões redondos nos cantos de baixo fazem o gato andar e
 pular (início do marco 6). O jogo também roda no iPad. O jogo fala português e
 inglês: abre no idioma do aparelho, e duas bandeiras na tela de início (ou a
-tecla L) trocam o idioma. Em inglês, o jogo se chama "Rainbow Cat Adventure".
+tecla L) trocam o idioma. O título oficial é "Rainbow Cat Adventure", usado em inglês.
 Um botão "i" na tela de início mostra a política de privacidade. A filha pediu 20 fases. Atualize esta seção a cada marco.
 
 ## Quem pede as mudanças
